@@ -1,0 +1,12 @@
+{
+    "name": "calculator-project",
+    "version": "1.0.0",
+    "description": "A modern calculator built with HTML, CSS, and JavaScript.",
+    "main": "index.html",
+    "scripts": {
+      "start": "live-server",
+      "build": "echo 'No build step needed'"
+    },
+    "author": "Your Name",
+    "license": "MIT"
+  }
